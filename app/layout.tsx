@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Alex Morgan | Lead Automation & Quality Engineer",
+  description:
+    "Senior SDET specializing in high-scale E2E frameworks, CI/CD reliability, and performance gatekeeping. Expert in Playwright, Cypress, k6, and enterprise test automation.",
+  keywords: [
+    "SDET",
+    "QA Engineer",
+    "Test Automation",
+    "Playwright",
+    "Cypress",
+    "CI/CD",
+    "Performance Testing",
+    "k6",
+    "JMeter",
+    "Selenium",
+  ],
+  authors: [{ name: "Alex Morgan" }],
+  openGraph: {
+    title: "Alex Morgan | Lead Automation & Quality Engineer",
+    description:
+      "Senior SDET specializing in high-scale E2E frameworks, CI/CD reliability, and performance gatekeeping.",
+    type: "website",
+  },
+  themeColor: "#0f172a",
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en" className="dark">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="bg-[#0f172a] text-[#f8fafc] antialiased">
+        <a href="#main-content" className="skip-link">
+          Skip to main content
+        </a>
+        {children}
+      </body>
+    </html>
+  );
+}
